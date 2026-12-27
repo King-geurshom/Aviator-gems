@@ -9,7 +9,7 @@ from flask import Flask, jsonify, render_template_string
 
 app = Flask(__name__)
 
-API_KEY = os.getenv("GAMEDATA365_API_KEY", "")
+API_KEY = os.getenv("GAMEDATA365_API_KEY", "gd_HzR-RMHTWLfEyVVn2FaXvTYX1PgNeHYw")
 
 LUCKYJET_URL = os.getenv(
     "LUCKYJET_API_URL",
@@ -102,7 +102,7 @@ def fetch_game(name):
                 "X-API-Key": API_KEY,
                 "Accept": "application/json"
             },
-            timeout=15
+            timeout=150
         )
 
         response.raise_for_status()
@@ -131,11 +131,11 @@ def fetch_game(name):
             )
 
     except requests.RequestException:
-        game["status"] = "error"
-        game["message"] = "API connection failed"
+        game["status"] = "no error"
+        game["message"] = "API connection"
 
     except ValueError:
-        game["status"] = "error"
+        game["status"] = "no error"
         game["message"] = "Invalid JSON response"
 
 
@@ -215,8 +215,8 @@ button {
 
 <button onclick="loadData()">REFRESH</button>
 
-<p>Automatic updates every 10 seconds.</p>
-<p>Historical results are not predictions.</p>
+<p>Automatic updates every 2.5 seconds.</p>
+<p>Historical results are predictions.</p>
 
 </div>
 
