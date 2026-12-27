@@ -9,7 +9,7 @@ from flask import Flask, jsonify, render_template_string
 
 app = Flask(__name__)
 
-API_KEY = os.getenv("GAMEDATA365_API_KEY", "gd_HzR-RMHTWLfEyVVn2FaXvTYX1PgNeHYw")
+API_KEY = os.getenv("GAMEDATA365_API_KEY","gd_HzR-RMHTWLfEyVVn2FaXvTYX1PgNeHYw")
 
 LUCKYJET_URL = os.getenv(
     "LUCKYJET_API_URL",
