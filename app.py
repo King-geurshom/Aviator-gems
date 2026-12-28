@@ -30,8 +30,8 @@ games = {
     "Lucky Jet": {
         "url": LUCKYJET_URL,
         "history": deque(maxlen=30),
-        "status": "waiting",
-        "message": "Waiting for API"
+        "status": "gd_HzR-RMHTWLfEyVVn2FaXvTYX1PgNeHYw"
+        "message": "gd_HzR-RMHTWLfEyVVn2FaXvTYX1PgNeHYw"
     }
 }
 
