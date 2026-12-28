@@ -31,7 +31,7 @@ games = {
         "url": LUCKYJET_URL,
         "history": deque(maxlen=30),
         "status": "gd_HzR-RMHTWLfEyVVn2FaXvTYX1PgNeHYw"
-        "message": "gd_HzR-RMHTWLfEyVVn2FaXvTYX1PgNeHYw"
+        "message": "API_KEY = os.getenv("GAMEDATA365_API_KEY",")
     }
 }
 
